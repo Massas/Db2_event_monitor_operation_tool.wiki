@@ -10,7 +10,7 @@ Functions in this tool are below.
 3. [イベントモニターの起動 (start your event monitor.)](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/START_EVENT_MONITOR)
 4. [イベントモニターの停止 (stop your event monitor.)](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/STOP_EVENT_MONITOR)
 5. [イベントモニターの設定・状況確認 (check your event monitor.(e.g. STATUS))](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/CHECK_EVENT_MONITOR)
-6. イベントモニターのフォーマット (format your event monitor's output)
+6. [イベントモニターのフォーマット (format your event monitor's output)](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/FORMAT_EVENT_MONITOR)
 7. イベントモニターのアウトプット削除 (delete your event monitor's output)
 8. スクリプト終了 (quit this tool)
 
