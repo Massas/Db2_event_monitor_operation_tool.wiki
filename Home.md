@@ -3,7 +3,7 @@
 ### This tool can manage and operate your Db2's event monitor!!
 
 機能は以下の８つです。
-Functions in this tool is below.
+Functions in this tool are below.
 
 1. [イベントモニターの作成 (create your event monitor.)](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/CREATE_EVENT_MONITOR)
 2. [イベントモニターの削除 (drop your event monitor.)](https://github.com/Massas/Db2_event_monitor_operation_tool/wiki/DROP_EVENT_MONITOR)
