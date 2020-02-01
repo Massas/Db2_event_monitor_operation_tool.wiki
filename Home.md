@@ -34,6 +34,10 @@ GROUP=""
 ./Db2_operate_event_monitor.sh
 ```
 
+6. ツールが起動される (start this tool)
+
+[ツール起動後の各機能の操作方法 (How to use functions after starting this tool)](https://github.com/Massas/Db2_event_monitor_operation_tool.wiki.git)
+
 ***
 
 ## 環境構築について (How to make environment in your server)
