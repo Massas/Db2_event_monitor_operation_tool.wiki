@@ -18,9 +18,9 @@ Functions in this tool is below.
 
 ## ツールの使用手順 How To Use This Tool!
 ***
-1. このリポジトリをダウンロードします
-2. Db2をインストールしたサーバの、任意のディレクトリに配置します
-3. viコマンド等エディタを使用して、Db2_operate_event_monitor.confのシェル変数に適当な値を設定します
+1. このリポジトリをダウンロードします (Download this repository.)
+2. Db2をインストールしたサーバの、任意のディレクトリに配置します (locate this tool on your server Installed IBM Db2(LUW).)
+3. viコマンド等エディタを使用して、Db2_operate_event_monitor.confのシェル変数に適当な値を設定します (To use this tool, edit below value in Db2_operate_event_monitor.conf with editer(e.g. vi).)
 ```Shell
 DBNAME=""
 ID=""
@@ -28,17 +28,17 @@ PASSWD=""
 OWNER=""
 GROUP=""
 ```
-4. Db2のインスタンスオーナーに切り替えます
-5. ツールを実行します
+4. Db2のインスタンスオーナーに切り替えます (switch user to instance owner of Db2.)
+5. ツールを実行します (execute this tool!)
 ```
 ./Db2_operate_event_monitor.sh
 ```
 
 ***
 
-## 環境構築について
-### kshのインストール方法
-rootユーザで以下のコマンドを実行してください。
+## 環境構築について (How to make environment in your server)
+### kshのインストール方法 (How to install ksh)
+rootユーザで以下のコマンドを実行してください。(execute below command by root user.)
 ```
 sudo apt-get install ksh
 ```
